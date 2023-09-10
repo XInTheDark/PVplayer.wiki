@@ -29,6 +29,8 @@ ZPTS.01, ZPTS.02, ZPTS.03, ZPTS.04, ZPTS.05, ZPTS.06, ZPTS.07, ZPTS.08, ZPTS.09,
 
 ---
 **In comparison...**
+
+Stockfish 16, fixed 16M nodes:
 ```
 Correct/Total:
 Stockfish 16: 30/42
