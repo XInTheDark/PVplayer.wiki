@@ -5,3 +5,5 @@ In releases, there will usually be three options available for users to download
 
 If the binary appears as not able to be executed, try running `chmod +x <filename>` to give it permission.
 Lastly, if the last two options both fail to work, please manually run or compile from source code.
+
+**Note: The 'fast' version of the executable currently works on only Mac. We are working to fix this as soon as possible; currently you may wish to either use the python file itself, the normal executable, or build the fast executable from source yourself.**
