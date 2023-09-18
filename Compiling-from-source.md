@@ -9,6 +9,7 @@ This method produces fast executables that have very small startup time. In comp
 1. Install cx_freeze: `pip install cx_Freeze`.
 2. Run the bash script `src/engine/engine_build_fast.sh`. If that doesn't work, you can also run: 
 ```
+cd src/engine
 cxfreeze -c engine_main.py --target-dir=build --target-name=pvengine
 ```
 
