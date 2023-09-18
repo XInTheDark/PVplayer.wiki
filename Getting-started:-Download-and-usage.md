@@ -11,10 +11,11 @@ PVengine is a command-line program that does NOT come with a chess GUI. Develope
 For a guide on some available chess GUIs, please visit [this article](https://github.com/official-stockfish/Stockfish/wiki/Download-and-usage#download-a-chess-gui).
 
 ## Note on installing PVengine into a chess GUI
-Installing PVengine into a chess GUI is quite straightforward; it requires minimal setup, and it is similar to any other engine.
-**However, you should take note of the following:**
+Please follow the following instructions to install PVengine into your chess GUI.
 
-PVengine requires an external engine in order to function. The path to this engine is set using the "ENGINE_PATH" UCI option, and you likely need to set it manually (this will occur only once, during the setup process). Every chess GUI that supports engine analysis would allow you to change UCI options; the detailed instructions are GUI-specific.
+1. Compile PVengine into an executable file. For instructions [see here](https://github.com/XInTheDark/PVplayer/wiki/Compiling-from-source).
+2. Add this executable as an engine into your GUI. The detailed instructions are GUI-specific. 
+3. PVengine requires an external engine in order to function. The path to this engine is set using the "ENGINE_PATH" UCI option, and you likely need to set it manually (this will occur only once, during the setup process). Every chess GUI that supports engine analysis would allow you to change UCI options; the detailed instructions are GUI-specific.
 
 ---
 
